@@ -1,0 +1,31 @@
+This project is a Library Management User Interface built using React with Vite as the build tool.
+The application allows users to:
+Search books by title or author
+Add new books (title + author)
+Remove existing books from the list
+View books dynamically updated in the UI
+
+Setup
+First, I created a new React project with Vite.
+Installed all the required dependencies and deleted the default starter code.
+
+Main Component
+I created one main component (App.jsx) to handle everything.
+Used React useState hook to store the list of books.
+
+Features Added
+A search bar to filter books by title or author.
+Input fields for title and author with a button to add books.
+A Remove button for each book to delete it from the list.
+All updates are shown instantly on the screen (dynamic rendering).
+
+Styling
+Wrote simple CSS to make it look clean.
+Displayed books in small cards instead of plain lists.
+
+What I Learned
+How to set up a React project using Vite.
+Basics of React like JSX, components, and hooks (useState).
+How to handle events like button clicks and input changes.
+How to filter and display lists dynamically in React.
+How to style a small web app and make it user-friendly.
